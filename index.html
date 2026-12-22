@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>이유줄눈 | 대표 직접 줄눈 시공 모바일 명함</title>
+<title>이유줄눈 | 직영 줄눈 시공 · 시공 사례 · 견적 예약</title>
 <meta name="description" content="외주 없는 직영 책임 시공 · 폴리우레아/케라폭시 · 시공 전후 비교 및 1만원 할인 견적 예약">
 <meta name="theme-color" content="#F5F2EC">
 <!-- Open Graph: 카카오톡·문자 링크 미리보기 -->
@@ -19,6 +19,24 @@
 <meta property="og:image:alt" content="이유줄눈 욕실 바닥 줄눈 십자 마감 클로즈업">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="image_src" href="https://sindy302647-cpu.github.io/iyu-julnun/og-cover-v2.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "이유줄눈",
+  "url": "https://sindy302647-cpu.github.io/iyu-julnun/",
+  "telephone": "+82-10-2489-9246",
+  "areaServed": ["용인", "경기", "서울"],
+  "description": "외주 없는 직영 시공. 대표와 전담 파트너가 욕실·현관·세탁실·주방 줄눈 시공을 직접 시공합니다.",
+  "sameAs": [
+    "https://blog.naver.com/jombe2000",
+    "https://m.place.naver.com/place/2011551608",
+    "https://www.youtube.com/@iyujulnun",
+    "https://www.instagram.com/ahhomecare2025",
+    "https://www.threads.com/@eyou7721"
+  ]
+}
+</script>
 <style>
   :root {
     --bg: #F5F2EC;
@@ -34,6 +52,8 @@
     --dark-ink: #FAF8F4;
     --shadow: 0 10px 28px rgba(28, 26, 23, 0.08);
     --radius: 18px;
+    --wrap: 1080px;
+    --nav-h: 54px;
   }
 
   @media (prefers-color-scheme: dark) {
@@ -54,20 +74,78 @@
   }
 
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html { scroll-behavior: smooth; }
   html, body {
     margin: 0;
     padding: 0;
     background: var(--bg);
     color: var(--ink);
-    font-family: Pretendard, -apple-system, BlinkMacSystemFont, sans-serif;
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
     line-height: 1.55;
     overflow-x: hidden;
+    word-break: keep-all;
   }
 
   .wrap {
-    max-width: 540px;
+    max-width: var(--wrap);
     margin: 0 auto;
-    padding: 16px 16px calc(96px + env(safe-area-inset-bottom));
+    padding: 14px 16px calc(96px + env(safe-area-inset-bottom));
+  }
+  section[id], div[id] { scroll-margin-top: calc(var(--nav-h) + 10px); }
+
+  /* ─────────── Top navigation (one line) ─────────── */
+  .topnav {
+    position: sticky; top: 0; z-index: 30;
+    background: rgba(245, 242, 236, 0.90);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--line);
+  }
+  @media (prefers-color-scheme: dark) {
+    .topnav { background: rgba(20, 19, 17, 0.90); }
+  }
+  .nav-inner {
+    max-width: var(--wrap);
+    margin: 0 auto;
+    height: var(--nav-h);
+    padding: 0 14px;
+    display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  }
+  .nav-brand {
+    display: inline-flex; align-items: baseline; gap: 5px;
+    text-decoration: none; color: var(--ink);
+    font-family: Hahmlet, Pretendard, serif;
+    font-weight: 800; font-size: 18px; letter-spacing: -0.03em; white-space: nowrap;
+  }
+  .nav-brand small { font-family: Pretendard, sans-serif; font-size: 9.5px; letter-spacing: 0.12em; color: var(--gold-deep); font-weight: 700; }
+  .nav-links { display: flex; align-items: center; gap: 12px; white-space: nowrap; }
+  .nav-links a {
+    text-decoration: none; color: var(--ink-muted);
+    font-size: 12.5px; font-weight: 700; letter-spacing: -0.02em;
+    padding: 6px 0;
+  }
+  .nav-links a.nav-cta {
+    color: #1A1712; background: var(--gold);
+    padding: 7px 11px; border-radius: 999px; font-weight: 800;
+  }
+  @media (max-width: 400px) {
+    .nav-links { gap: 9px; }
+    .nav-links a { font-size: 11.5px; }
+    .nav-brand { font-size: 16px; }
+    .nav-brand small { display: none; }
+    .nav-links a.nav-cta { padding: 6px 9px; }
+  }
+  @media (max-width: 345px) {
+    .nav-links { gap: 7px; }
+    .nav-links a { font-size: 10.5px; }
+  }
+  @media (min-width: 720px) {
+    .nav-inner { padding: 0 24px; }
+    .nav-brand { font-size: 21px; }
+    .nav-brand small { font-size: 10.5px; }
+    .nav-links { gap: 26px; }
+    .nav-links a { font-size: 14px; }
+    .nav-links a.nav-cta { padding: 8px 16px; }
   }
 
   /* Hero */
@@ -78,7 +156,7 @@
     background: var(--dark-card);
     color: var(--dark-ink);
     box-shadow: var(--shadow);
-    margin-bottom: 16px;
+    margin-bottom: 14px;
   }
   .hero-media {
     position: relative;
@@ -195,11 +273,18 @@
     font-size: 17px;
     font-weight: 700;
     letter-spacing: -0.02em;
+    font-family: Hahmlet, Pretendard, serif;
   }
   .sec-hint {
     font-size: 12px;
     color: var(--gold-deep);
     font-weight: 600;
+    white-space: nowrap;
+  }
+  .sec-lead {
+    margin: -2px 0 12px;
+    font-size: 13px;
+    color: var(--ink-muted);
   }
 
   /* Before / After Slider */
@@ -342,6 +427,101 @@
     display: block;
   }
 
+  /* ─────────── Case gallery ─────────── */
+  .gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+  .g-item { margin: 0; }
+  .g-item .ph {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    border-radius: 12px;
+    overflow: hidden;
+    background: var(--surface-soft);
+  }
+  .g-item img {
+    width: 100%; height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .g-item.square .ph { aspect-ratio: 1 / 1; }
+  .g-item figcaption {
+    margin-top: 5px;
+    font-size: 11.5px;
+    color: var(--ink-muted);
+    line-height: 1.4;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 5px;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 2px 7px;
+    border-radius: 999px;
+    letter-spacing: -0.01em;
+    background: var(--surface-soft);
+    color: var(--ink-muted);
+  }
+  .tag-after { background: var(--gold-soft); color: var(--gold-deep); }
+
+  .partner {
+    margin-top: 16px;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 14px;
+    background: var(--surface-soft);
+  }
+  .partner-head {
+    display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px;
+    margin-bottom: 6px;
+  }
+  .partner-badge {
+    font-size: 10.5px; font-weight: 800;
+    background: var(--ink); color: var(--surface);
+    padding: 3px 9px; border-radius: 999px;
+  }
+  .partner h3 { margin: 0; font-size: 14.5px; letter-spacing: -0.02em; }
+  .partner p { margin: 0 0 10px; font-size: 12.5px; color: var(--ink-muted); }
+  .partner p a { color: var(--gold-deep); font-weight: 700; text-decoration: none; }
+  .partner .gallery { gap: 8px; max-width: 560px; }
+
+  /* ─────────── Process 4 steps ─────────── */
+  .process {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .p-step {
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 13px 13px 12px;
+    position: relative;
+  }
+  .p-step .p-no {
+    display: inline-block;
+    font-size: 10.5px; font-weight: 800;
+    letter-spacing: 0.09em;
+    color: var(--gold-deep);
+    margin-bottom: 5px;
+  }
+  .p-step h3 {
+    margin: 0 0 4px;
+    font-size: 14.5px;
+    letter-spacing: -0.02em;
+  }
+  .p-step p {
+    margin: 0;
+    font-size: 12px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+  }
+
   /* Material compare */
   .mat-grid {
     display: grid;
@@ -458,6 +638,93 @@
     font-weight: 600;
   }
 
+  /* Channel directory */
+  .channel-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+  }
+  .ch-link {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    padding: 10px 11px;
+    border-radius: 12px;
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    text-decoration: none;
+    color: var(--ink);
+    min-width: 0;
+  }
+  .ch-link .ic {
+    flex: 0 0 auto;
+    width: 30px; height: 30px;
+    display: grid; place-items: center;
+    font-size: 15px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 9px;
+  }
+  .ch-link .tx { min-width: 0; line-height: 1.3; }
+  .ch-link .tx b { display: block; font-size: 12.5px; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .ch-link .tx span { display: block; font-size: 10.5px; color: var(--ink-muted); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* Share Link Copy */
+  .copy-box {
+    background: var(--surface-soft);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 11px 13px;
+    display: flex; align-items: center; gap: 8px;
+  }
+  .copy-box p {
+    margin: 0; flex: 1 1 auto;
+    font-size: 13px; color: var(--ink);
+    word-break: break-all;
+    user-select: all; -webkit-user-select: all;
+  }
+  .copy-btn {
+    flex: 0 0 auto;
+    background: var(--ink); color: var(--surface);
+    border: none; border-radius: 9px;
+    font-family: inherit; font-size: 12px; font-weight: 700;
+    padding: 8px 11px; cursor: pointer;
+  }
+  .copy-hint { margin: 7px 0 0; font-size: 12px; color: var(--ink-muted); }
+  .copy-toast { display: none; margin: 6px 0 0; font-size: 12px; font-weight: 700; color: #1F7A3F; }
+  .copy-toast.show { display: block; }
+
+  /* Quick contact actions */
+  .contact-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .contact-actions a {
+    display: flex; align-items: center; justify-content: center; gap: 6px;
+    text-decoration: none;
+    font-size: 13.5px; font-weight: 700;
+    padding: 13px 8px;
+    border-radius: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface-soft);
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .contact-actions a.primary { background: var(--gold); color: #1A1712; border-color: transparent; }
+  .contact-sub { margin: 0 0 8px; font-size: 12.5px; color: var(--ink-muted); font-weight: 600; }
+
+  /* Footer */
+  .site-foot {
+    margin: 6px 0 0;
+    padding: 4px 2px 0;
+    font-size: 12px;
+    color: var(--ink-muted);
+    line-height: 1.7;
+  }
+  .site-foot b { color: var(--ink); }
+
   /* Sticky Bottom CTA */
   .bottom-bar {
     position: fixed;
@@ -476,7 +743,7 @@
     }
   }
   .bottom-inner {
-    max-width: 540px;
+    max-width: 560px;
     margin: 0 auto;
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1.6fr;
@@ -515,14 +782,58 @@
     background: var(--gold);
     color: #1A1712;
   }
+
+  /* ─────────── Desktop ─────────── */
+  @media (min-width: 820px) {
+    .wrap { padding: 22px 24px calc(110px + env(safe-area-inset-bottom)); }
+    .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; }
+    .hero-media { height: 100%; min-height: 430px; }
+    .hero-body { padding: 34px 34px 30px; display: flex; flex-direction: column; justify-content: center; }
+    .hero-title { font-size: 33px; }
+    .hero-sub { font-size: 15px; }
+    .card { padding: 24px; border-radius: 22px; margin-bottom: 18px; }
+    .sec-title { font-size: 22px; }
+    .sec-lead { font-size: 14px; }
+    .gallery { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .g-item figcaption { font-size: 12px; }
+    .partner { padding: 18px; }
+    .partner .gallery { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+    .process { grid-template-columns: repeat(4, 1fr); gap: 12px; }
+    .p-step { padding: 16px; }
+    .p-step h3 { font-size: 16px; }
+    .p-step p { font-size: 13px; }
+    .channel-grid { grid-template-columns: repeat(4, 1fr); gap: 10px; }
+    .contact-actions { grid-template-columns: repeat(4, 1fr); }
+    .mat-card { padding: 16px; }
+    .mat-card p { font-size: 13.5px; }
+    .faq-q { font-size: 15px; padding: 14px 0; }
+    .faq-a { font-size: 14px; }
+    .promo { padding: 18px 22px; }
+    .promo strong { font-size: 16px; }
+    .promo span { font-size: 13.5px; }
+    .ba-box { aspect-ratio: 16 / 9; }
+    .mini-photo { height: 220px; }
+  }
 </style>
 </head>
 <body>
-  <main class="wrap">
+  <header class="topnav" aria-label="주요 메뉴">
+    <div class="nav-inner">
+      <a class="nav-brand" href="#top">이유줄눈<small>EYOU GROUT</small></a>
+      <nav class="nav-links" aria-label="섹션 바로가기">
+        <a href="#cases">시공 사례</a>
+        <a href="#scope">시공 범위</a>
+        <a href="#faq">자주 묻는 질문</a>
+        <a href="#contact" class="nav-cta">예약·문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap" id="top">
     <!-- Hero -->
     <section class="hero">
       <div class="hero-media">
-        <img src="hero-grout.jpg" alt="이유줄눈 욕실 바닥 줄눈 마감">
+        <img src="hero-grout.jpg" alt="이유줄눈 욕실 바닥 줄눈 마감" fetchpriority="high">
         <div class="hero-badge-row">
           <span class="pill">용인 · 경기 · 서울 직영</span>
           <span class="pill pill-gold">외주 없는 직영 시공</span>
@@ -559,7 +870,7 @@
     </section>
 
     <!-- Before & After -->
-    <section class="card">
+    <section class="card" id="before-after">
       <div class="sec-head">
         <h2 class="sec-title">시공 전 · 후 직접 비교해 보세요</h2>
         <span class="sec-hint">좌우로 밀기 ↔</span>
@@ -577,17 +888,79 @@
       <p class="ba-caption">가루 날리고 쉽게 변색되는 백시멘트를 깊게 파낸 뒤, 물과 오염에 강한 줄눈재로 채워 넣습니다.</p>
     </section>
 
+    <!-- Case Gallery -->
+    <section class="card" id="cases">
+      <div class="sec-head">
+        <h2 class="sec-title">시공 사례</h2>
+        <span class="sec-hint">실제 시공 사진</span>
+      </div>
+      <p class="sec-lead">용인 역북 단지 입주 전 줄눈 시공 현장입니다. 시공 전·후와 마감 디테일을 사진으로 확인해 보세요.</p>
+
+      <div class="gallery">
+        <figure class="g-item">
+          <div class="ph"><img src="cases/bath-before-2.jpg" alt="줄눈 시공 전 욕실 바닥 모습" loading="lazy"></div>
+          <figcaption><span class="tag">시공 전</span>욕실 바닥 · 백시멘트 줄눈</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/bath-after-2.jpg" alt="줄눈 시공 후 욕실 바닥 완성" loading="lazy"></div>
+          <figcaption><span class="tag tag-after">시공 후</span>욕실 바닥 · 깔끔한 마감</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/bath-before-1.jpg" alt="줄눈 시공 전 어두운 타일 욕실 바닥" loading="lazy"></div>
+          <figcaption><span class="tag">시공 전</span>욕실 바닥 · 변색된 줄눈</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/bath-after-1.jpg" alt="줄눈 시공 후 어두운 타일 욕실 바닥 완성" loading="lazy"></div>
+          <figcaption><span class="tag tag-after">시공 후</span>욕실 바닥 · 줄눈 시공 완성</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/detail-bath-1.jpg" alt="욕실 바닥 십자 줄눈 마감 디테일" loading="lazy"></div>
+          <figcaption><span class="tag">디테일</span>십자 마감 · 욕실</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/detail-bath-2.jpg" alt="욕실 바닥 십자 줄눈 마감 디테일 2" loading="lazy"></div>
+          <figcaption><span class="tag">디테일</span>십자 마감 · 욕실</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/detail-laundry.jpg" alt="세탁실 바닥 줄눈 십자 마감 디테일" loading="lazy"></div>
+          <figcaption><span class="tag">디테일</span>십자 마감 · 세탁실</figcaption>
+        </figure>
+        <figure class="g-item">
+          <div class="ph"><img src="cases/detail-entrance.jpg" alt="현관 바닥 줄눈 십자 마감 디테일" loading="lazy"></div>
+          <figcaption><span class="tag">디테일</span>십자 마감 · 현관</figcaption>
+        </figure>
+      </div>
+
+      <div class="partner">
+        <div class="partner-head">
+          <span class="partner-badge">협력 팀 연계 시공</span>
+          <h3>탄성코트 · 발코니 · 세탁실 · 다용도실</h3>
+        </div>
+        <p>이유줄눈과 함께하는 저희 팀이 시공합니다. 탄성코트 문의도 <a href="tel:010-2489-9246">010-2489-9246</a>으로 연결해 드립니다.</p>
+        <div class="gallery">
+          <figure class="g-item square">
+            <div class="ph"><img src="cases/tansung-1.jpg" alt="탄성코트 시공 전후 비교 - 발코니" loading="lazy"></div>
+            <figcaption><span class="tag">협력 팀</span>탄성코트 · 발코니 전·후</figcaption>
+          </figure>
+          <figure class="g-item square">
+            <div class="ph"><img src="cases/tansung-2.jpg" alt="탄성코트 시공 전후 비교 - 세탁실" loading="lazy"></div>
+            <figcaption><span class="tag">협력 팀</span>탄성코트 · 세탁실 전·후</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
     <!-- Space Tabs -->
-    <section class="card">
+    <section class="card" id="scope">
       <div class="sec-head">
         <h2 class="sec-title">공간별 시공 안내</h2>
         <span class="sec-hint">터치해서 보기</span>
       </div>
-      <div class="tabs" role="tablist">
-        <button class="tab-btn active" data-tab="bath">욕실 바닥·벽</button>
-        <button class="tab-btn" data-tab="entrance">현관·중문</button>
-        <button class="tab-btn" data-tab="laundry">세탁실·베란다</button>
-        <button class="tab-btn" data-tab="kitchen">주방·실리콘</button>
+      <div class="tabs" role="tablist" aria-label="공간별 시공 안내 탭">
+        <button class="tab-btn active" data-tab="bath" role="tab" aria-selected="true">욕실 바닥·벽</button>
+        <button class="tab-btn" data-tab="entrance" role="tab" aria-selected="false">현관·중문</button>
+        <button class="tab-btn" data-tab="laundry" role="tab" aria-selected="false">세탁실·베란다</button>
+        <button class="tab-btn" data-tab="kitchen" role="tab" aria-selected="false">주방·실리콘</button>
       </div>
 
       <div class="tab-panel active" id="tab-bath">
@@ -601,7 +974,7 @@
       <div class="tab-panel" id="tab-entrance">
         <div class="spec-list">
           <div class="spec-row"><strong>시공 부위</strong><span>현관 바닥 타일 (신발 흙먼지 오염 집중 구역)</span></div>
-          <div class="spec-row"><strong>추천 자재</strong><span>타일 톤 맞춘 차분한 조색 / 펄 선택 가능</span></div>
+          <div class="spec-row"><strong>추천 자재</strong><span>타일 톤에 맞춘 차분한 조색 선택 가능</span></div>
           <div class="spec-row"><strong>핵심 효과</strong><span>물걸레질 한 번으로 먼지·얼룩 간편 관리</span></div>
         </div>
       </div>
@@ -611,7 +984,7 @@
           <div class="spec-row"><strong>시공 부위</strong><span>세탁실, 다용도실, 안방·거실 베란다 바닥</span></div>
           <div class="spec-row"><strong>핵심 효과</strong><span>결로·세탁수 습기로 생기는 곰팡이 예방</span></div>
         </div>
-        <img class="mini-photo" src="laundry-after.jpg" alt="세탁실 줄눈 시공 완성">
+        <img class="mini-photo" src="laundry-after.jpg" alt="세탁실 줄눈 시공 완성" loading="lazy">
       </div>
 
       <div class="tab-panel" id="tab-kitchen">
@@ -622,8 +995,39 @@
       </div>
     </section>
 
+    <!-- Process 4 steps -->
+    <section class="card" id="process">
+      <div class="sec-head">
+        <h2 class="sec-title">시공 과정 4단계</h2>
+        <span class="sec-hint">대표와 전담 파트너 직영</span>
+      </div>
+      <p class="sec-lead">파기부터 마감 검수까지, 모든 과정을 대표와 전담 파트너가 직접 진행합니다.</p>
+      <div class="process">
+        <div class="p-step">
+          <span class="p-no">STEP 01</span>
+          <h3>현장 확인</h3>
+          <p>욕실·현관·세탁실 등 시공 부위와 타일 상태, 면적을 먼저 확인합니다.</p>
+        </div>
+        <div class="p-step">
+          <span class="p-no">STEP 02</span>
+          <h3>틈새 정리 · 청소</h3>
+          <p>변색되고 오염된 기존 줄눈을 깊게 파내고, 틈새 먼지를 깨끗이 정리합니다.</p>
+        </div>
+        <div class="p-step">
+          <span class="p-no">STEP 03</span>
+          <h3>자재 주입</h3>
+          <p>타일과 용도에 맞는 줄눈재를 고르게 채워 넣고 표면을 정리합니다.</p>
+        </div>
+        <div class="p-step">
+          <span class="p-no">STEP 04</span>
+          <h3>마감 검수</h3>
+          <p>마무리 상태를 꼼꼼히 점검하고, 고객님과 함께 최종 마감을 확인합니다.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Material Compare -->
-    <section class="card">
+    <section class="card" id="materials">
       <div class="sec-head">
         <h2 class="sec-title">자재 선택 가이드</h2>
         <span class="sec-hint">현장 맞춤 추천</span>
@@ -643,34 +1047,88 @@
     </section>
 
     <!-- FAQ -->
-    <section class="card">
+    <section class="card" id="faq">
       <div class="sec-head">
         <h2 class="sec-title">자주 묻는 질문</h2>
       </div>
       <div class="faq-item">
-        <button class="faq-q">견적은 어떻게 받나요? <span>+</span></button>
+        <button class="faq-q" type="button" aria-expanded="false">견적은 어떻게 받나요? <span>+</span></button>
         <div class="faq-a">시공하실 공간(욕실 수, 현관, 베란다 등)과 지역/단지명을 톡톡이나 문자로 보내주시면 바로 정확한 견적 안내해 드립니다.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">시공 후 물 사용은 언제부터 가능한가요? <span>+</span></button>
+        <button class="faq-q" type="button" aria-expanded="false">견적 상담은 무료인가요? <span>+</span></button>
+        <div class="faq-a">네, 사진·전화·방문 견적 상담 모두 무료입니다. 네이버 예약으로 원하시는 날짜와 시간을 선택하시면 됩니다.</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">시공 후 물 사용은 언제부터 가능한가요? <span>+</span></button>
         <div class="faq-a">일반적으로 시공 완료 후 24시간 건조 뒤에 물 사용을 권장합니다. 입주·거주 일정에 맞춰 동선도 안내해 드려요.</div>
       </div>
       <div class="faq-item">
-        <button class="faq-q">다른 업체와 뭐가 다른가요? <span>+</span></button>
+        <button class="faq-q" type="button" aria-expanded="false">다른 업체와 뭐가 다른가요? <span>+</span></button>
         <div class="faq-a">외주나 일용직 알바에게 넘기지 않고 대표와 전담 파트너가 직접 파기부터 청소·주입·마감까지 책임 시공합니다. 실제 현장 후기를 블로그에서 바로 확인하실 수 있어요.</div>
       </div>
     </section>
 
-    <!-- Blog & Review Links -->
-    <section class="card">
+    <!-- Contact & Channels -->
+    <section class="card" id="contact">
       <div class="sec-head">
-        <h2 class="sec-title">실제 시공 후기 더 보기</h2>
+        <h2 class="sec-title">예약·문의</h2>
+        <span class="sec-hint">09:00 ~ 20:00</span>
       </div>
-      <div class="link-row">
-        <a class="ext-link" href="https://blog.naver.com/jombe2000" target="_blank" rel="noopener">📝 네이버 블로그 후기</a>
-        <a class="ext-link" href="https://booking.naver.com/booking/5/bizes/1767461" target="_blank" rel="noopener">📅 네이버 무료 견적 예약</a>
+      <div class="contact-actions">
+        <a class="primary" href="tel:010-2489-9246">📞 010-2489-9246</a>
+        <a href="sms:010-2489-9246">✉️ 문자 상담</a>
+        <a href="https://talk.naver.com/WFBME23" target="_blank" rel="noopener">💬 네이버 톡톡</a>
+        <a href="https://booking.naver.com/booking/5/bizes/1767461" target="_blank" rel="noopener">📅 네이버 예약</a>
+      </div>
+
+      <p class="contact-sub">채널 바로가기</p>
+      <div class="channel-grid">
+        <a class="ch-link" href="https://blog.naver.com/jombe2000" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📝</span><span class="tx"><b>네이버 블로그</b><span>시공 후기 · 현장 기록</span></span>
+        </a>
+        <a class="ch-link" href="https://m.place.naver.com/place/2011551608" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📍</span><span class="tx"><b>스마트플레이스</b><span>업체 정보 · 사진 · 리뷰</span></span>
+        </a>
+        <a class="ch-link" href="https://booking.naver.com/booking/5/bizes/1767461" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📅</span><span class="tx"><b>네이버 예약</b><span>무료 견적 상담 · 1만원 할인</span></span>
+        </a>
+        <a class="ch-link" href="https://talk.naver.com/WFBME23" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">💬</span><span class="tx"><b>네이버 톡톡</b><span>사진 보내고 바로 상담</span></span>
+        </a>
+        <a class="ch-link" href="https://www.youtube.com/@iyujulnun" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">▶️</span><span class="tx"><b>유튜브</b><span>숏폼 시공 영상</span></span>
+        </a>
+        <a class="ch-link" href="https://www.instagram.com/ahhomecare2025" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">📸</span><span class="tx"><b>인스타그램</b><span>시공 사진 · 릴스</span></span>
+        </a>
+        <a class="ch-link" href="https://www.threads.com/@eyou7721" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">🧵</span><span class="tx"><b>스레드</b><span>일상 · 시공 소식</span></span>
+        </a>
+        <a class="ch-link" href="https://bizprofile.daangn.com/biz_accounts/2969010/" target="_blank" rel="noopener">
+          <span class="ic" aria-hidden="true">🥕</span><span class="tx"><b>당근 비즈프로필</b><span>동네 소식 · 단골 혜택</span></span>
+        </a>
+      </div>
+
+      <!-- Share Link Copy -->
+      <div style="margin-top:16px;">
+        <div class="sec-head" style="margin-bottom:8px;">
+          <h3 class="sec-title" style="font-size:15px;">온라인 명함 주소</h3>
+          <span class="sec-hint">길게 눌러 복사</span>
+        </div>
+        <div class="copy-box">
+          <p id="shareUrl">https://sindy302647-cpu.github.io/iyu-julnun/</p>
+          <button class="copy-btn" type="button" id="copyLinkBtn">복사</button>
+        </div>
+        <p class="copy-hint">위 주소를 길게 눌러 복사하거나 복사 버튼을 누른 뒤, 문자·카톡에 그대로 붙여넣으세요.</p>
+        <p class="copy-toast" id="copyToast">주소를 복사했어요.</p>
       </div>
     </section>
+
+    <footer class="site-foot">
+      <b>이유줄눈</b> · 대표 안상운 · 용인·경기·서울 직영 시공<br>
+      외주 없는 직영 시공 · 대표와 전담 파트너 · 문의 <a href="tel:010-2489-9246" style="color:inherit;font-weight:700;text-decoration:none;">010-2489-9246</a>
+    </footer>
   </main>
 
   <!-- Sticky Bottom Bar -->
@@ -718,9 +1176,10 @@
     // Tabs
     document.querySelectorAll('.tab-btn').forEach((btn) => {
       btn.addEventListener('click', () => {
-        document.querySelectorAll('.tab-btn').forEach((b) => b.classList.remove('active'));
+        document.querySelectorAll('.tab-btn').forEach((b) => { b.classList.remove('active'); b.setAttribute('aria-selected', 'false'); });
         document.querySelectorAll('.tab-panel').forEach((p) => p.classList.remove('active'));
         btn.classList.add('active');
+        btn.setAttribute('aria-selected', 'true');
         document.getElementById('tab-' + btn.dataset.tab).classList.add('active');
       });
     });
@@ -730,8 +1189,35 @@
       q.addEventListener('click', () => {
         const item = q.parentElement;
         const open = item.classList.toggle('open');
+        q.setAttribute('aria-expanded', open ? 'true' : 'false');
         q.querySelector('span').textContent = open ? '−' : '+';
       });
+    });
+
+    // Share link copy
+    const copyBtn = document.getElementById('copyLinkBtn');
+    const copyToast = document.getElementById('copyToast');
+    const shareUrl = document.getElementById('shareUrl').textContent.trim();
+    function showToast() {
+      copyToast.classList.add('show');
+      clearTimeout(showToast._t);
+      showToast._t = setTimeout(() => copyToast.classList.remove('show'), 2400);
+    }
+    function fallbackCopy() {
+      const range = document.createRange();
+      range.selectNodeContents(document.getElementById('shareUrl'));
+      const sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+      try { document.execCommand('copy'); showToast(); } catch (e) {}
+      sel.removeAllRanges();
+    }
+    copyBtn.addEventListener('click', () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).then(showToast).catch(fallbackCopy);
+      } else {
+        fallbackCopy();
+      }
     });
   </script>
 </body>
